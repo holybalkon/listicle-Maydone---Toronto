@@ -1,0 +1,5 @@
+# Toronto Appliance Repair Guide
+User-agent: *
+Allow: /
+
+Sitemap: https://toronto-appliance-repair-guide.com/sitemap.xml
