@@ -9,10 +9,10 @@
     </mask>
   </defs><rect width="130" height="130" rx="24" fill="#f3f4f7"/><g transform="translate(5 15)">
   
-  <g fill="#1f5fe0">
+  <g fill="#0a0a0a">
     <!-- roof + chimney -->
     <path d="M26 14h11v26H26z"/>
-    <path d="M6 51L60 10l54 41" fill="none" stroke="#1f5fe0" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M6 51L60 10l54 41" fill="none" stroke="#0a0a0a" stroke-width="9" stroke-linejoin="round"/>
     <!-- wrench -->
     <g mask="url(#wrench-cut)" transform="rotate(-45 60 68)">
       <circle cx="60.5" cy="46" r="13"/>
