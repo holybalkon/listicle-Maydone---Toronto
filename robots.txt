@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://toronto-appliance-repair-guide.com/sitemap.xml
+Sitemap: https://bestappliancerepairtoronto.online/sitemap.xml
